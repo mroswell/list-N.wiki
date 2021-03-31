@@ -1,5 +1,6 @@
 Welcome to the list-N wiki!
 ```
+sqlite-utils transform listN.db listN \
 --column-order EPA_reg_num \
 --column-order Safer_or_Toxic \
 --column-order Active_ingredient \
