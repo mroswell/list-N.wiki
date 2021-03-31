@@ -11,7 +11,7 @@ sqlite-utils transform listN.db listN \
 --column-order Contact_time \
 --column-order Formulation_type \
 --column-order Follow_directions_for_this_virus \
---column-order Date_on_List_N
+--column-order Date_on_List_N \
 --column-order Why_on_List_N \
 --column-order ID \
 ```
